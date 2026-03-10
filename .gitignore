@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# 日志文件
+*.log
+
+# 数据文件
+flights_*.json
+deals_*.json
+monitor.out
+
+# 配置文件（包含敏感信息）
+flight_config.json
+scraper_config.json
+
+# Node.js / Frontend
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ChromeDriver
+chromedriver.exe
+chromedriver
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+~$*
+
+# 邮件相关（包含密码）
+email_config.json
+.smtp_password

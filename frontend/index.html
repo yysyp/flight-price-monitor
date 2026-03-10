@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>酒吧行业调查报告</title>
+    
+    <!-- Google Fonts Import -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@300;400;600&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#2563EB',
+                        'accent-1': '#0891B2',
+                        'accent-2': '#F59E0B',
+                        neutral: '#64748B'
+                    },
+                    fontFamily: {
+                        'title': ['"Montserrat"', '"Noto Sans SC"', 'sans-serif'],
+                        'body': ['"Inter"', '"Noto Sans SC"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        :root {
+            --primary-color: #2563EB;
+            --accent-1-color: #0891B2;
+            --accent-2-color: #F59E0B;
+            --neutral-color: #64748B;
+            --slide-background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
+            --font-title: 'Montserrat', 'Noto Sans SC', sans-serif;
+            --font-body: 'Inter', 'Noto Sans SC', sans-serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            background: #1a1a1a;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .slide-bg {
+            background: var(--slide-background);
+        }
+        
+        .slide-container {
+            width: 1440px;
+            height: 810px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div id="app"></div>
+    
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

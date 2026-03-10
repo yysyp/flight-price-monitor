@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    overflow: hidden;
+}
+
+.slide-bg {
+    background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
+}
+
+/* Custom utility classes */
+.text-primary {
+    color: var(--primary-color);
+}
+
+.bg-accent-1 {
+    background-color: var(--accent-1-color);
+}
+
+.bg-accent-2 {
+    background-color: var(--accent-2-color);
+}
+
+.border-primary {
+    border-color: var(--primary-color);
+}
+
+.bg-slide {
+    background: var(--slide-background);
+}
+
+/* Smooth transitions */
+* {
+    transition: all 0.3s ease;
+}
+
+/* Print styles */
+@media print {
+    body {
+        background: white;
+    }
+    
+    .slide-bg {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}

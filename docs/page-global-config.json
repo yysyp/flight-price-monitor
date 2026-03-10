@@ -1,0 +1,14 @@
+{
+  "slideStyle": "Business",
+  "colorScheme": "Modern Business Blue",
+  "primaryColor": "#2563EB",
+  "accentColor1": "#0891B2",
+  "accentColor2": "#F59E0B",
+  "neutralColor": "#64748B",
+  "background": {
+    "type": "gradient",
+    "value": "linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%)"
+  },
+  "fontTitle": "'Montserrat', 'Noto Sans SC', sans-serif",
+  "fontBody": "'Inter', 'Noto Sans SC', sans-serif"
+}
