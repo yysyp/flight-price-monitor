@@ -3,7 +3,7 @@ server:
 
 spring:
   application:
-    name: springboot4-demo
+    name: springboot4-order-system
 
 management:
   endpoints:
@@ -18,3 +18,9 @@ logging:
   level:
     com.example.demo: DEBUG
     org.springframework.web: INFO
+
+# 订单系统配置
+order:
+  system:
+    name: 订单管理系统
+    version: 1.0.0
